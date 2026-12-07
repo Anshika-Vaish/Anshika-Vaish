@@ -77,7 +77,7 @@ A backend-focused e-commerce application built using Java 21 and Spring Boot, de
 
 **Tech Stack:** Java 21 | Spring Boot | Spring Security | JWT | MySQL | Redis
 
-🔗 Explore my GitHub repositories for the project.
+🔗 [View Repository](https://github.com/Anshika-Vaish/AJIO-E-Commerce-Backend)
 
 ---
 
